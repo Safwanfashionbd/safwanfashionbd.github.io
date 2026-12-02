@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="bn"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SAFWAN | পাঞ্জাবি শপ, কামরাঙ্গীরচর</title>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f1ec;--sf:#fff;--tx:#1f1b17;--mu:#6b625a;--ac:#0f4c4a;--act:#fff;--rd:#c8302f;--ln:#e5dfd6;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121110;--sf:#1c1a18;--tx:#f2ede6;--mu:#b3aaa0;--ac:#3fa8a3;--act:#06201f;--rd:#ef6a68;--ln:#33302c;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121110;--sf:#1c1a18;--tx:#f2ede6;--mu:#b3aaa0;--ac:#3fa8a3;--act:#06201f;--rd:#ef6a68;--ln:#33302c;color-scheme:dark}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:"Hind Siliguri","Noto Sans Bengali",system-ui,sans-serif;line-height:1.5;padding-bottom:calc(70px + env(safe-area-inset-bottom,0px))}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:var(--sf);border-bottom:1px solid var(--ln);display:flex;align-items:center;justify-content:space-between;padding:10px 14px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--sf);z-index:31}
+.ib{background:none;border:0;color:var(--tx);font-size:1.5rem;padding:4px 8px;text-decoration:none;cursor:pointer}
+.logo{font-size:1.7rem;font-weight:700;letter-spacing:.18em;color:var(--ac);text-align:center;line-height:1}
+.logo small{display:block;font-size:.62rem;letter-spacing:.2em;color:var(--mu);font-weight:500;margin-top:3px}
+.wrap{max-width:720px;margin:0 auto;padding:0 12px}
+.banner{margin:12px 0;border-radius:14px;padding:26px 20px;background:linear-gradient(120deg,#0f4c4a,#7a2a2a);color:#fff;text-align:center}
+.banner h1{margin:0 0 6px;font-size:1.5rem}.banner p{margin:0 0 14px;opacity:.9}
+.banner a{display:inline-block;background:#fff;color:#0f4c4a;font-weight:700;padding:9px 22px;border-radius:10px;text-decoration:none}
+.hd{display:flex;justify-content:space-between;align-items:center;background:var(--ac);color:var(--act);border-radius:8px;padding:9px 14px;margin:22px 0 12px}
+.hd h2{margin:0;font-size:1.1rem}.hd button{background:var(--act);color:var(--ac);border:0;border-radius:6px;padding:3px 12px;font:inherit;font-weight:600;cursor:pointer}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.p{background:var(--sf);border:1px solid var(--ln);border-radius:12px;padding:8px;position:relative;display:flex;flex-direction:column}
+.im{aspect-ratio:3/4;border-radius:8px;display:flex;align-items:center;justify-content:center;color:var(--c)}
+.im{background:color-mix(in srgb,var(--c) 14%,var(--sf))}
+.im svg{width:62%;height:auto}
+.tag{position:absolute;top:12px;left:12px;background:var(--rd);color:#fff;font-size:.72rem;font-weight:700;padding:1px 8px;border-radius:99px}
+.p h3{font-size:.95rem;margin:8px 0 0;font-weight:600}
+.p .cd{font-size:.82rem;color:var(--mu)}
+.pr{font-weight:700;color:var(--ac);margin:2px 0 8px}.pr s{color:var(--mu);font-weight:400;font-size:.82rem;margin-right:6px}
+.p button{margin-top:auto;background:var(--ac);color:var(--act);border:0;border-radius:8px;padding:9px;font:inherit;font-weight:600;cursor:pointer}
+.nt{font-size:.82rem;color:var(--mu);text-align:center;margin:26px 0 8px}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--sf);border-top:1px solid var(--ln);display:flex;padding:8px 8px calc(8px + env(safe-area-inset-bottom,0px))}
+.bar a{flex:1;text-align:center;text-decoration:none;color:var(--tx);font-size:.8rem;font-weight:500}
+.bar span{display:block;font-size:1.4rem;line-height:1.2}
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:40;display:none}
+.ov.o{display:block}
+.dr{position:absolute;top:0;bottom:0;left:0;width:78%;max-width:320px;background:var(--sf);padding:calc(14px + env(safe-area-inset-top,0px)) 0 14px;overflow:auto}
+.dr .x{display:block;margin-left:auto;margin-right:14px}
+.dr h4{margin:10px 16px;color:var(--mu);font-size:.85rem}
+.dr a{display:block;padding:13px 16px;border-top:1px solid var(--ln);color:var(--tx);text-decoration:none;font-weight:500}
+.dr .i{padding:10px 16px;font-size:.88rem;color:var(--mu)}
+.im{overflow:hidden}.im img{width:100%;height:100%;object-fit:cover}
+.gear{position:fixed;right:10px;bottom:calc(76px + env(safe-area-inset-bottom,0px));z-index:35;display:none;flex-direction:column;gap:6px}
+.gear button{background:var(--rd);color:#fff;border:0;border-radius:99px;padding:10px 16px;font:inherit;font-weight:600;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+.md{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:92%;max-width:420px;max-height:92%;overflow:auto;background:var(--sf);border-radius:14px;padding:16px;display:grid;gap:8px}
+.md h3{margin:0}.md input,.md select{font:inherit;font-size:16px;padding:10px;border:1px solid var(--ln);border-radius:8px;background:var(--bg);color:var(--tx);width:100%}
+.md img{max-width:110px;border-radius:8px;display:none}.md .r{display:flex;gap:8px}.md .r button{flex:1;padding:11px;border:0;border-radius:8px;font:inherit;font-weight:600;background:var(--ac);color:var(--act)}.md .r .g{background:var(--ln);color:var(--tx)}
+.ad{display:flex;gap:6px;margin-bottom:6px}.ad button{flex:1;padding:6px;font-size:.85rem;background:var(--ln);color:var(--tx)}
+.ts{position:fixed;top:calc(64px + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);z-index:60;background:#000;color:#fff;padding:8px 16px;border-radius:99px;display:none}
+</style>
+<style>artifact-sync,artifact-local{display:contents}</style></head>
+<body>
+<header>
+  <button class="ib" id="mb" aria-label="মেনু">☰</button>
+  <div class="logo">SAFWAN<small>PUNJABI · কামরাঙ্গীরচর</small></div>
+  <a class="ib" href="tel:01300874404" aria-label="কল">📞</a>
+</header>
+
+<div class="ov" id="ov"><div class="dr" id="dr">
+  <button class="ib x" id="cl">✕</button>
+  <h4>ক্যাটাগরি</h4><div id="cats"><a href="#" data-c="-1">সব প্রোডাক্ট</a><a href="#" data-c="0">ঈদ কালেকশন</a><a href="#" data-c="1">কাতান পাঞ্জাবি</a><a href="#" data-c="2">এমব্রয়ডারি পাঞ্জাবি</a><a href="#" data-c="3">প্রিন্ট পাঞ্জাবি</a><a href="#" data-c="4">প্রিমিয়াম কোটি</a></div>
+  <div class="i">📍 কামরাঙ্গীরচর, ঢাকা - ১২১১<br>📞 ০১৩০০-৮৭৪৪০৪</div>
+</div></div>
+
+<main class="wrap">
+  <div class="banner"><h1>নতুন কালেকশন এসেছে</h1><p>পছন্দের পাঞ্জাবি বেছে নিন, অর্ডার করুন WhatsApp-এ</p><a href="#list">কালেকশন দেখুন</a></div>
+  <div id="list"></div>
+  <p class="nt" id="nt">নমুনা ডিজাইন ও দাম। আসল ছবি ও দাম শীঘ্রই যোগ হবে।</p>
+</main>
+
+<div class="ts" id="ts">সেভ হচ্ছে…</div>
+<div class="gear" id="gear"><button data-add="1">➕ প্রোডাক্ট যোগ</button><button data-clr="1" data-k="1">নিশ্চিত? আবার চাপুন</button></div>
+<div class="ov" id="adm"><div class="md"><h3 id="mt">প্রোডাক্ট</h3>
+<input id="f_n" placeholder="নাম (যেমন: নেভি ব্লু কাতান)"><input id="f_c" placeholder="কোড (ফাঁকা রাখলে নিজে বসবে)" inputmode="numeric"><input id="f_p" placeholder="দাম ৳" inputmode="numeric"><input id="f_o" placeholder="আগের দাম (ছাড় দেখাতে, ঐচ্ছিক)" inputmode="numeric"><select id="f_k"></select><input id="f_f" type="file" accept="image/*"><img id="pv" alt="">
+<div class="r"><button id="sv">সেভ করুন</button><button id="cn" class="g">বাতিল</button></div></div></div>
+<script type="application/json" id="pdata">[]</script>
+<nav class="bar">
+  <a href="https://wa.me/8801300874404"><span>💬</span>WhatsApp</a>
+  <a href="tel:01300874404"><span>📞</span>Call Now</a>
+  <a href="https://maps.google.com/?q=Kamrangirchar+Dhaka+1211"><span>📍</span>ঠিকানা</a>
+</nav>
+
+<script>
+var CATS=["ঈদ কালেকশন","কাতান পাঞ্জাবি","এমব্রয়ডারি পাঞ্জাবি","প্রিন্ট পাঞ্জাবি","প্রিমিয়াম কোটি"];
+var COL=["#1d3f6e","#7a2a52","#0f5b57","#222222","#8b6b2e","#5a2a7a","#2f5d2a","#9a3b2b"];
+var NM=["নেভি ব্লু","মেরুন","ডার্ক টিল","কালো","গোল্ডেন","পার্পল","গ্রিন","ব্রাউন"];
+var P=null,CUR=-1,ADM=false;try{P=JSON.parse(document.getElementById("pdata").textContent)}catch(e){}
+if(!Array.isArray(P)){P=[];CATS.forEach(function(c,ci){for(var i=0;i<4;i++){var k=(ci*3+i)%8,b=900+((ci*4+i)*70)%600,d=(i%2==0);
+P.push({id:"s"+ci+i,s:1,c:ci,n:NM[k]+" কালার "+c.split(" ")[0],col:COL[k],code:100+ci*10+i,pr:b,old:d?Math.round(b*1.25/10)*10:0,img:""})}})}
+var esc=function(s){return String(s).replace(/[&<>"']/g,function(c){return "&#"+c.charCodeAt(0)+";"})};
+var SVG='<svg viewBox="0 0 100 130" fill="currentColor"><path d="M34 6l16 10 16-10 12 6 18 24-12 10-6-8v82H22V38l-6 8L4 36 22 12z"/><rect x="48" y="16" width="4" height="30" fill="#fff" opacity=".6"/></svg>';
+var bn=function(n){return Number(n).toLocaleString("bn-BD",{useGrouping:false})};
+function card(p){return '<div class="p">'+(p.old>p.pr?'<span class="tag">-'+bn(Math.round((1-p.pr/p.old)*100))+'%</span>':'')+'<div class="im" style="--c:'+p.col+'">'+(p.img?'<img alt="" src="'+p.img+'">':SVG)+'</div><h3>'+esc(p.n)+'</h3><div class="cd">কোড: '+bn(p.code)+'</div><div class="pr">'+(p.old?'<s>৳'+bn(p.old)+'</s>':'')+'৳'+bn(p.pr)+'</div>'+(ADM?'<div class="ad"><button data-e="'+p.id+'">✏️ বদলান</button><button data-d="'+p.id+'">🗑 মুছুন</button></div>':'')+'<button data-o="'+esc(p.n)+' (কোড '+p.code+') - ৳'+p.pr+'">Buy Now</button></div>'}
+function sec(ci){return '<div class="hd"><h2>'+CATS[ci]+'</h2><button data-c="'+ci+'">সব দেখুন</button></div><div class="grid">'+P.filter(function(p){return p.c==ci}).map(card).join("")+'</div>'}
+function show(ci){CUR=ci;var has=function(i){return P.some(function(p){return p.c==i})};var h=!P.length?'<p class="nt">প্রোডাক্ট শীঘ্রই আসছে। কল বা WhatsApp করুন।</p>':ci<0?CATS.map(function(_,i){return has(i)?sec(i):''}).join(""):sec(ci);document.getElementById("list").innerHTML=h;document.getElementById("nt").style.display=P.some(function(p){return p.s})?"":"none"}
+var cats=document.getElementById("cats");
+cats.innerHTML='<a href="#" data-c="-1">সব প্রোডাক্ট</a>'+CATS.map(function(c,i){return '<a href="#" data-c="'+i+'">'+c+'</a>'}).join("");
+var ov=document.getElementById("ov");
+function tog(o){ov.classList.toggle("o",o)}
+document.getElementById("mb").onclick=function(){tog(true)};
+document.getElementById("cl").onclick=function(){tog(false)};
+ov.onclick=function(e){if(e.target===ov)tog(false)};
+document.addEventListener("click",function(e){
+  var t=e.target.closest("[data-c]");
+  if(t){e.preventDefault();show(+t.dataset.c);tog(false);document.getElementById("list").scrollIntoView();return}
+  var b=e.target.closest("[data-o]");
+  if(b){var m="আসসালামু আলাইকুম, আমি এই পাঞ্জাবিটি অর্ডার করতে চাই: "+b.dataset.o;window.open("https://wa.me/8801300874404?text="+encodeURIComponent(m),"_blank")}
+});
+var art=null,ed=null,img="",$=function(i){return document.getElementById(i)};
+var num=function(s){return +String(s).replace(/[০-৯]/g,function(d){return "০১২৩৪৫৬৭৮৯".indexOf(d)})||0};
+function toast(m){$("ts").textContent=m;$("ts").style.display=m?"block":"none"}
+async function persist(){$("adm").classList.remove("o");toast("সেভ হচ্ছে…");show(CUR);
+var c=document.documentElement.cloneNode(true);c.querySelector("#pdata").textContent=JSON.stringify(P).replace(/</g,"\\u003c");
+c.querySelector("#list").innerHTML="";c.querySelector("#gear").removeAttribute("style");c.querySelector("#ts").removeAttribute("style");c.querySelector("#nt").removeAttribute("style");
+try{await art.publish("<!DOCTYPE html>\n"+c.outerHTML)}catch(e){toast("সেভ হয়নি, আবার চেষ্টা করুন");setTimeout(function(){toast("")},3000)}}
+function openF(id){ed=id?P.filter(function(p){return p.id==id})[0]:null;img=ed?ed.img||"":"";
+$("mt").textContent=ed?"প্রোডাক্ট বদলান":"নতুন প্রোডাক্ট";$("f_k").innerHTML=CATS.map(function(c,i){return '<option value="'+i+'">'+c+'</option>'}).join("");
+$("f_n").value=ed?ed.n:"";$("f_c").value=ed?ed.code:"";$("f_p").value=ed?ed.pr:"";$("f_o").value=ed&&ed.old?ed.old:"";$("f_k").value=ed?ed.c:(CUR<0?0:CUR);
+$("pv").src=img;$("pv").style.display=img?"block":"none";$("f_f").value="";$("adm").classList.add("o")}
+$("f_f").onchange=function(){var f=this.files[0];if(!f)return;var r=new FileReader();r.onload=function(){var i=new Image();i.onload=function(){var s=Math.min(1,640/Math.max(i.width,i.height)),cv=document.createElement("canvas");cv.width=i.width*s;cv.height=i.height*s;cv.getContext("2d").drawImage(i,0,0,cv.width,cv.height);img=cv.toDataURL("image/jpeg",.78);$("pv").src=img;$("pv").style.display="block"};i.src=r.result};r.readAsDataURL(f)};
+$("cn").onclick=function(){$("adm").classList.remove("o")};
+$("sv").onclick=function(){var n=$("f_n").value.trim(),pr=num($("f_p").value);if(!n||!pr){toast("নাম আর দাম দিন");setTimeout(function(){toast("")},2000);return}
+var mx=0;P.forEach(function(p){if(+p.code>mx)mx=+p.code});
+var o={id:ed?ed.id:"p"+Date.now(),c:+$("f_k").value,n:n,code:num($("f_c").value)||mx+1,pr:pr,old:num($("f_o").value),img:img,col:ed?ed.col:COL[P.length%8]};
+if(ed)P=P.map(function(p){return p.id==ed.id?o:p});else P.unshift(o);persist()};
+document.addEventListener("click",function(e){var t;
+if(t=e.target.closest("[data-add]")){openF(null)}
+else if(t=e.target.closest("[data-clr]")){if(t.dataset.k){P=P.filter(function(p){return !p.s});persist()}else{t.dataset.k=1;t.textContent="নিশ্চিত? আবার চাপুন"}}
+else if(t=e.target.closest("[data-e]")){openF(t.dataset.e)}
+else if(t=e.target.closest("[data-d]")){if(t.dataset.k){var d=t.dataset.d;P=P.filter(function(p){return p.id!=d});persist()}else{t.dataset.k=1;t.textContent="নিশ্চিত?"}}});
+(async function(){try{if(!window.claude)return;var u=await claude.use("user");if(u&&await u.isOwner()){art=await claude.use("artifact");if(art){ADM=true;$("gear").style.display="flex";show(CUR)}}}catch(e){}})();
+show(-1);
+</script>
+
+
+</body></html>
